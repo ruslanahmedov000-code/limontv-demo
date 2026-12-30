@@ -1,0 +1,78 @@
+{
+  "version": "demo-0.2.0",
+  "preview": true,
+  "categories": [
+    {
+      "id": "tv-test",
+      "kind": "tv",
+      "glyph": "▣",
+      "name": {
+        "az": "TV sınağı",
+        "ru": "Тест ТВ",
+        "en": "TV test"
+      },
+      "channels": [
+        {
+          "id": "tv-a",
+          "name": {
+            "az": "Dinamik görüntü",
+            "ru": "Динамическое изображение",
+            "en": "Moving test pattern"
+          },
+          "kind": "tv",
+          "format": "HLS",
+          "url": "media/a/index.m3u8",
+          "demo": true
+        },
+        {
+          "id": "tv-b",
+          "name": {
+            "az": "Rəng zolaqları",
+            "ru": "Цветовые полосы",
+            "en": "Colour bars"
+          },
+          "kind": "tv",
+          "format": "HLS",
+          "url": "media/b/index.m3u8",
+          "demo": true
+        }
+      ]
+    },
+    {
+      "id": "radio-test",
+      "kind": "radio",
+      "glyph": "◉",
+      "name": {
+        "az": "Radio sınağı",
+        "ru": "Тест радио",
+        "en": "Radio test"
+      },
+      "channels": [
+        {
+          "id": "radio-az-demo",
+          "name": {
+            "az": "Səs nümunəsi · MP3",
+            "ru": "Тестовый голос · MP3",
+            "en": "Voice test · MP3"
+          },
+          "kind": "radio",
+          "format": "MP3",
+          "url": "media/radio-az.mp3",
+          "demo": true
+        },
+        {
+          "id": "radio-world-demo",
+          "name": {
+            "az": "Səs nümunəsi · AAC",
+            "ru": "Тестовый голос · AAC",
+            "en": "Voice test · AAC"
+          },
+          "kind": "radio",
+          "format": "AAC",
+          "url": "media/radio-world.m4a",
+          "demo": true
+        }
+      ]
+    }
+  ]
+}
