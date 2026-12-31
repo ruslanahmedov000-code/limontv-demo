@@ -66,3 +66,6 @@ body.tv .catalog-tab{min-height:62px;font-size:22px;gap:12px}body.tv .catalog-sw
 
 .catalog-switch{max-width:590px;margin-bottom:12px;width:100%}
 body.tv .catalog-switch{max-width:590px}
+
+/* Website branding, independent of the video stream and remote focus. */
+.stream-watermark{position:absolute;z-index:3;top:8px;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);color:#ffdf36;font-family:Arial,sans-serif;font-size:12px;font-size:clamp(11px,1vw,18px);font-weight:600;line-height:1.2;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 5px #000;pointer-events:none;user-select:none;opacity:.92}.stream-watermark[hidden]{display:none!important}
