@@ -53,3 +53,16 @@ body.tv .android-offer a,body.tv .apk-modal{min-height:56px}
 @media(max-width:480px){.android-offer{padding:10px;gap:8px}.android-offer a{padding:9px 12px}}
 
 .privacy-note{border-top:1px solid var(--line);padding:14px 0;margin:18px 0 10px;color:var(--muted);font-size:14px}.privacy-note label{display:inline-flex;align-items:center;gap:9px;color:var(--text);font-weight:650}.privacy-note p{margin-top:7px;max-width:80ch}.privacy-note input{width:18px;height:18px}
+
+/* Always-visible mode selector above the country grid. Separate TV and radio catalogues. */
+.catalog-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 13px;padding:4px;background:#112731;border:1px solid var(--line);border-radius:15px;position:sticky;top:8px;z-index:6}
+.catalog-tab{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:10px 12px;border:1px solid transparent;background:#1d3943;color:var(--text);font-weight:750;font-size:17px;border-radius:11px;white-space:nowrap}
+.catalog-tab[aria-pressed=true]{background:var(--lemon);color:#10242e;border-color:var(--lemon)}
+.catalog-tab small{font-size:.78em;padding:4px 7px;background:rgba(9,23,29,.13);border-radius:9px;font-weight:800}
+.catalog-tab[aria-pressed=false] small{background:#112731;color:var(--muted)}
+.catalog-tab:disabled{opacity:.4;cursor:default}.catalog-tab:focus-visible{outline:3px solid #fff;outline-offset:2px}
+body.tv .catalog-tab{min-height:62px;font-size:22px;gap:12px}body.tv .catalog-switch{top:10px}
+@media(max-width:480px){.catalog-tab{font-size:16px;gap:6px;padding:9px 7px}.catalog-switch{margin-bottom:10px}}
+
+.catalog-switch{max-width:590px;margin-bottom:12px;width:100%}
+body.tv .catalog-switch{max-width:590px}
