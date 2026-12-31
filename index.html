@@ -12,8 +12,8 @@
 <link rel="apple-touch-icon" sizes="152x152" href="./apple-touch-icon-152-v2.png">
 <link rel="apple-touch-icon" sizes="167x167" href="./apple-touch-icon-167-v2.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180-v2.png">
-<link rel="stylesheet" href="./style.css?v=024"><title>LemOnTv</title>
-<script defer src="./js/hls.min.js"></script><script defer src="./js/app.js?v=024"></script>
+<link rel="stylesheet" href="./style.css?v=025"><title>LemOnTv</title>
+<script defer src="./js/hls.min.js"></script><script defer src="./js/app.js?v=025"></script>
 </head>
 <body>
 <div class="shell">
@@ -21,8 +21,9 @@
 <div class="brand"><img src="assets/brand.png" alt="LemOnTv" width="60" height="60"><div><h1>LemOnTv</h1><p data-t="tagline">TV və radio</p></div></div>
 <div class="settings"><div class="langs" aria-label="Language"><button type="button" class="lang" data-lang="az">AZ</button><button type="button" class="lang" data-lang="ru">RU</button><button type="button" class="lang" data-lang="en">EN</button></div><button id="mode" class="quiet" type="button"></button><button id="install" type="button" class="accent small"><span aria-hidden="true">＋</span> <span data-t="install">Quraşdır</span></button></div>
 </header>
-<section class="hero"><div><div class="badge"><span class="dot"></span><span data-t="preview">LemOnTv · V0.2.4</span></div><h2 data-t="headline">Bir ekran. Bütün cihazlar.</h2><p data-t="description">Telefon və Smart TV üçün vahid pleyer.</p></div><div class="hero-art"><img src="assets/icon-512.png" alt="" width="140" height="140"><div class="rings"></div></div></section>
+<section class="hero"><div><div class="badge"><span class="dot"></span><span data-t="preview">LemOnTv · V0.2.5</span></div><h2 data-t="headline">Bir ekran. Bütün cihazlar.</h2><p data-t="description">Telefon və Smart TV üçün vahid pleyer.</p></div><div class="hero-art"><img src="assets/icon-512.png" alt="" width="140" height="140"><div class="rings"></div></div></section>
 <div class="test-note"><span class="note-icon">i</span><p data-t="notice">Kanallar və radiostansiyalar birbaşa mənbələrdən açılır.</p><span id="connection" aria-live="polite"></span></div>
+<section id="android-offer" class="android-offer" aria-label="Android APK" hidden><div><strong data-t="apkTitle">Android TV və Android</strong><small data-t="apkNote">LemOnTv 0.10.4 · Android 8+</small></div><a id="android-apk-download" href="./android/LemOnTv-Android-0.10.4.apk" download="LemOnTv-Android-0.10.4.apk" data-t="apkDownload">APK yüklə</a></section>
 <main class="layout" id="main">
 <div class="catalog">
 <div class="section-head"><h2 data-t="catalog">Kateqoriyalar</h2><button class="quiet" id="fav-filter" type="button" aria-pressed="false">☆ <span data-t="favorites">Seçilmişlər</span></button></div>
@@ -33,7 +34,7 @@
 </div>
 <section class="player-panel" id="player-panel" aria-label="Player">
 <div class="section-head"><h2 data-t="player">Pleyer</h2><span class="format" id="format">HLS</span></div>
-<div class="screen" id="screen" tabindex="0"><div id="tv-hints" class="tv-hints" hidden aria-live="polite"><div id="tv-hint-title"></div><div class="hint-row"><span><kbd>↑</kbd> <span data-t="next">Növbəti</span></span><span><kbd>↓</kbd> <span data-t="prev">Əvvəlki</span></span><span><kbd>BACK</kbd> <span data-t="backScreen">Geri</span></span></div></div><button id="exit-full" type="button" class="exit-full" data-t="backScreen">Geri</button><video id="video" playsinline controls preload="metadata"></video>
+<div class="screen" id="screen" tabindex="0" aria-label="Player"><div id="tv-hints" class="tv-hints" hidden aria-live="polite"><div id="tv-hint-title"></div><div class="hint-row"><span><kbd>↑</kbd> <span data-t="next">Növbəti</span></span><span><kbd>↓</kbd> <span data-t="prev">Əvvəlki</span></span><span><kbd>BACK</kbd> <span data-t="backScreen">Geri</span></span></div></div><button id="exit-full" type="button" class="exit-full" data-t="backScreen">Geri</button><video id="video" playsinline controls preload="metadata"></video>
 <div class="radio-art" id="radio-art" hidden><div class="radio-disc"><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><p data-t="radioAudio">Səsli yayım sınağı</p></div>
 <div id="empty" class="empty"><img src="assets/icon-192.png" width="70" height="70" alt=""><p data-t="choose">Kanal seçin</p><small data-t="chooseSub">Siyahıdan seçmək üçün düyməni basın</small></div>
 </div>
@@ -47,5 +48,5 @@
 </main>
 <footer><span>LemOnTv · <span data-t="private">TV və radio</span></span><span data-t="footer">Birbaşa oynatma • Hesab və ödəniş yoxdur</span></footer>
 </div>
-<div id="modal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="close-modal" class="icon close" type="button" aria-label="Close">×</button><img src="assets/icon-192.png" width="68" height="68" alt=""><h2 id="modal-title" data-t="installTitle">LemOnTv nişanı əlavə et</h2><p id="device-info"></p><div id="install-instructions"></div><button id="native-install" class="accent" type="button" hidden data-t="install">Quraşdır</button><button id="close2" class="quiet" type="button" data-t="close">Bağla</button></div></div>
+<div id="modal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="close-modal" class="icon close" type="button" aria-label="Close">×</button><img src="assets/icon-192.png" width="68" height="68" alt=""><h2 id="modal-title" data-t="installTitle">LemOnTv nişanı əlavə et</h2><p id="device-info"></p><div id="install-instructions"></div><a id="apk-modal-download" class="apk-modal" href="./android/LemOnTv-Android-0.10.4.apk" download="LemOnTv-Android-0.10.4.apk" data-t="apkDownload">APK yüklə</a><button id="native-install" class="accent" type="button" hidden data-t="install">Quraşdır</button><button id="close2" class="quiet" type="button" data-t="close">Bağla</button></div></div>
 </body></html>
