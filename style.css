@@ -68,4 +68,4 @@ body.tv .catalog-tab{min-height:62px;font-size:22px;gap:12px}body.tv .catalog-sw
 body.tv .catalog-switch{max-width:590px}
 
 /* Website branding, independent of the video stream and remote focus. */
-.stream-watermark{position:absolute;z-index:3;top:8px;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);color:#ffdf36;font-family:Arial,sans-serif;font-size:12px;font-size:clamp(11px,1vw,18px);font-weight:600;line-height:1.2;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 5px #000;pointer-events:none;user-select:none;opacity:.92}.stream-watermark[hidden]{display:none!important}
+.stream-watermark{position:absolute;z-index:3;bottom:8px;bottom:max(8px,env(safe-area-inset-bottom));right:10px;right:max(10px,env(safe-area-inset-right));color:#ffdf36;font-family:Arial,sans-serif;font-size:12px;font-size:clamp(11px,1vw,18px);font-weight:600;line-height:1.2;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 5px #000;pointer-events:none;user-select:none;opacity:.92}.stream-watermark[hidden]{display:none!important}

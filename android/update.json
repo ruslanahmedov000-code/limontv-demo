@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packageName": "local.ruslan.lemontv.test",
-  "versionCode": 22,
-  "versionName": "0.10.6",
+  "versionCode": 23,
+  "versionName": "0.10.7",
   "available": true,
-  "apkUrl": "https://lemontv.ru/android/LemOnTv-Android-0.10.6.apk",
-  "sha256": "22eff70717c388bc7df2623deda1803e884e13f03043799ede3077f16d392ec6",
-  "sizeBytes": 1536333,
+  "apkUrl": "https://lemontv.ru/android/LemOnTv-Android-0.10.7.apk",
+  "sha256": "065e28dd2a72e495270d8c095bfc9a5d04e8afa345e51b9bb248ca3445eace27",
+  "sizeBytes": 1557368,
   "certSha256": "29cfdd7855d1ec3a73171d660f35ed9967154932b8b5a07cc1ac6377a284bb71"
 }
