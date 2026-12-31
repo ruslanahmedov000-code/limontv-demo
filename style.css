@@ -51,3 +51,5 @@ body.tv button:disabled:focus{outline:none!important}
 body.tv .android-offer a,body.tv .apk-modal{min-height:56px}
 .apk-modal{margin:8px 8px 8px 0}
 @media(max-width:480px){.android-offer{padding:10px;gap:8px}.android-offer a{padding:9px 12px}}
+
+.privacy-note{border-top:1px solid var(--line);padding:14px 0;margin:18px 0 10px;color:var(--muted);font-size:14px}.privacy-note label{display:inline-flex;align-items:center;gap:9px;color:var(--text);font-weight:650}.privacy-note p{margin-top:7px;max-width:80ch}.privacy-note input{width:18px;height:18px}

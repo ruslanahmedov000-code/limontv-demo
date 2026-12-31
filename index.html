@@ -12,8 +12,8 @@
 <link rel="apple-touch-icon" sizes="152x152" href="./apple-touch-icon-152-v2.png">
 <link rel="apple-touch-icon" sizes="167x167" href="./apple-touch-icon-167-v2.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180-v2.png">
-<link rel="stylesheet" href="./style.css?v=025"><title>LemOnTv</title>
-<script defer src="./js/hls.min.js"></script><script defer src="./js/app.js?v=025"></script>
+<link rel="stylesheet" href="./style.css?v=026"><title>LemOnTv</title>
+<script defer src="./js/hls.min.js"></script><script defer src="./js/stats.js?v=026"></script><script defer src="./js/app.js?v=026"></script>
 </head>
 <body>
 <div class="shell">
@@ -21,7 +21,7 @@
 <div class="brand"><img src="assets/brand.png" alt="LemOnTv" width="60" height="60"><div><h1>LemOnTv</h1><p data-t="tagline">TV və radio</p></div></div>
 <div class="settings"><div class="langs" aria-label="Language"><button type="button" class="lang" data-lang="az">AZ</button><button type="button" class="lang" data-lang="ru">RU</button><button type="button" class="lang" data-lang="en">EN</button></div><button id="mode" class="quiet" type="button"></button><button id="install" type="button" class="accent small"><span aria-hidden="true">＋</span> <span data-t="install">Quraşdır</span></button></div>
 </header>
-<section class="hero"><div><div class="badge"><span class="dot"></span><span data-t="preview">LemOnTv · V0.2.5</span></div><h2 data-t="headline">Bir ekran. Bütün cihazlar.</h2><p data-t="description">Telefon və Smart TV üçün vahid pleyer.</p></div><div class="hero-art"><img src="assets/icon-512.png" alt="" width="140" height="140"><div class="rings"></div></div></section>
+<section class="hero"><div><div class="badge"><span class="dot"></span><span data-t="preview">LemOnTv · V0.2.6</span></div><h2 data-t="headline">Bir ekran. Bütün cihazlar.</h2><p data-t="description">Telefon və Smart TV üçün vahid pleyer.</p></div><div class="hero-art"><img src="assets/icon-512.png" alt="" width="140" height="140"><div class="rings"></div></div></section>
 <div class="test-note"><span class="note-icon">i</span><p data-t="notice">Kanallar və radiostansiyalar birbaşa mənbələrdən açılır.</p><span id="connection" aria-live="polite"></span></div>
 <section id="android-offer" class="android-offer" aria-label="Android APK" hidden><div><strong data-t="apkTitle">Android TV və Android</strong><small data-t="apkNote">LemOnTv 0.10.4 · Android 8+</small></div><a id="android-apk-download" href="./android/LemOnTv-Android-0.10.4.apk" download="LemOnTv-Android-0.10.4.apk" data-t="apkDownload">APK yüklə</a></section>
 <main class="layout" id="main">
@@ -46,7 +46,7 @@
 <div class="player-bottom"><button id="stop" type="button" class="quiet" disabled data-t="stop">Dayandır</button><button id="source-info-toggle" class="source-info-icon" type="button" disabled aria-expanded="false" aria-controls="source-info" aria-label="Mənbə haqqında məlumat" title="Mənbə haqqında məlumat">ⓘ</button></div><div id="source-info" class="source-info" hidden><h3 data-t="sourceInfo">Mənbə haqqında məlumat</h3><dl><div><dt data-t="streamProtocol">Protokol</dt><dd id="info-protocol"></dd></div><div><dt data-t="streamHost">Yayım serveri</dt><dd id="info-host"></dd></div><div><dt data-t="sourceVerification">Mənbənin yoxlanması</dt><dd id="info-provenance"></dd></div><div><dt data-t="networkVerification">Texniki yoxlama</dt><dd id="info-network"></dd></div></dl><a id="source-info-evidence" target="_blank" rel="noopener noreferrer" hidden data-t="verifiedSourcePage">Mənbənin rəsmi səhifəsi</a><p class="muted" id="info-disclaimer" data-t="sourceDisclaimer">Texniki yoxlama oynatma və ya hüquqların təsdiqi deyil.</p></div><a id="source-link" href="#" target="_blank" rel="noopener noreferrer" hidden data-t="official">Rəsmi mənbə</a>
 </section>
 </main>
-<footer><span>LemOnTv · <span data-t="private">TV və radio</span></span><span data-t="footer">Birbaşa oynatma • Hesab və ödəniş yoxdur</span></footer>
+<section class="privacy-note"><label><input type="checkbox" id="audience-opt" checked> <span data-t="statsOpt">Anonim statistika</span></label><p data-t="statsNotice">Qeydiyyatsız ümumi baxış statistikası: müvəqqəti brauzer sessiyası və oynatma vəziyyəti. Şəxsi məlumat və MAC ünvanı toplanmır. İstənilən vaxt söndürə bilərsiniz.</p></section><footer><span>LemOnTv · <span data-t="private">TV və radio</span></span><span data-t="footer">Birbaşa oynatma • Hesab və ödəniş yoxdur</span></footer>
 </div>
 <div id="modal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button id="close-modal" class="icon close" type="button" aria-label="Close">×</button><img src="assets/icon-192.png" width="68" height="68" alt=""><h2 id="modal-title" data-t="installTitle">LemOnTv nişanı əlavə et</h2><p id="device-info"></p><div id="install-instructions"></div><a id="apk-modal-download" class="apk-modal" href="./android/LemOnTv-Android-0.10.4.apk" download="LemOnTv-Android-0.10.4.apk" data-t="apkDownload">APK yüklə</a><button id="native-install" class="accent" type="button" hidden data-t="install">Quraşdır</button><button id="close2" class="quiet" type="button" data-t="close">Bağla</button></div></div>
 </body></html>
