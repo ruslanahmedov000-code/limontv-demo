@@ -1997,6 +1997,99 @@
       "flag": "assets/flag-cn.svg"
     },
     {
+      "id": "ir",
+      "kind": "tv",
+      "name": {
+        "az": "İran",
+        "ru": "Иран",
+        "en": "Iran"
+      },
+      "glyph": "🇮🇷",
+      "channels": [
+        {
+          "id": "ir-ifilm2",
+          "name": {
+            "az": "iFilm 2",
+            "ru": "iFilm 2",
+            "en": "iFilm 2"
+          },
+          "kind": "tv",
+          "format": "HLS",
+          "url": "https://live.presstv.co.uk/hls/ifilm2_4_482/index.m3u8",
+          "demo": false,
+          "verification": "two_manifest_and_head_checks",
+          "countryName": {
+            "az": "İran",
+            "ru": "Иран",
+            "en": "Iran"
+          },
+          "sourceInfo": {
+            "provenance": "unconfirmed",
+            "host": "live.presstv.co.uk",
+            "transport": "two_manifest_and_head_checks",
+            "checkedDate": "2026-12-31",
+            "webCheck": "cors_hls_candidate",
+            "sourcePage": "https://www.ifilmtv.ir/News/Content/72796/"
+          },
+          "official": "https://www.ifilmtv.ir/News/Content/72796/"
+        },
+        {
+          "id": "ir-ifilm-ar",
+          "name": {
+            "az": "iFilm Arabic",
+            "ru": "iFilm Arabic",
+            "en": "iFilm Arabic"
+          },
+          "kind": "tv",
+          "format": "HLS",
+          "url": "https://live.presstv.co.uk/hls/ifilmar_4_482/index.m3u8",
+          "demo": false,
+          "verification": "two_manifest_and_head_checks",
+          "countryName": {
+            "az": "İran",
+            "ru": "Иран",
+            "en": "Iran"
+          },
+          "sourceInfo": {
+            "provenance": "unconfirmed",
+            "host": "live.presstv.co.uk",
+            "transport": "two_manifest_and_head_checks",
+            "checkedDate": "2026-12-31",
+            "webCheck": "cors_hls_candidate",
+            "sourcePage": "https://ar.ifilmtv.ir/Home/Live"
+          },
+          "official": "https://ar.ifilmtv.ir/Home/Live"
+        },
+        {
+          "id": "ir-ifilm-en",
+          "name": {
+            "az": "iFilm English",
+            "ru": "iFilm English",
+            "en": "iFilm English"
+          },
+          "kind": "tv",
+          "format": "HLS",
+          "url": "https://live.presstv.co.uk/hls/ifilmen_4_482/index.m3u8",
+          "demo": false,
+          "verification": "two_manifest_and_head_checks",
+          "countryName": {
+            "az": "İran",
+            "ru": "Иран",
+            "en": "Iran"
+          },
+          "sourceInfo": {
+            "provenance": "unconfirmed",
+            "host": "live.presstv.co.uk",
+            "transport": "two_manifest_and_head_checks",
+            "checkedDate": "2026-12-31",
+            "webCheck": "cors_hls_candidate",
+            "sourcePage": "https://en.ifilmtv.ir/Home/Live"
+          },
+          "official": "https://en.ifilmtv.ir/Home/Live"
+        }
+      ]
+    },
+    {
       "id": "radio-az",
       "kind": "radio",
       "name": {
